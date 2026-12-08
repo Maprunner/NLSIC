@@ -1,29 +1,19 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>NLSIC SI card checker</title>
-  <style>
-    body{font-family:Arial,Helvetica,sans-serif;margin:20px}
-    .drop{border:2px dashed #888;border-radius:8px;padding:30px;text-align:center;color:#444}
-    .drop.dragover{border-color:#2b8;box-shadow:0 0 8px rgba(43,136,68,0.2)}
-    .summary{margin-top:20px}
-    table{border-collapse:collapse;width:100%;max-width:720px}
-    th,td{border:1px solid #ddd;padding:6px 8px;text-align:left}
-    th{background:#f5f5f5}
-    .meta{margin-top:8px;color:#666}
-    .error{color:#a00;margin-top:10px}
-  </style>
-</head>
-<body>
-  <h2>NLSIC SI card checker</h2>
-  <div class="drop" id="drop">Drop your results CSV file here</div>
-  <div class="meta" id="meta"></div>
-  <div class="summary" id="summary"></div>
-  <div style="margin-top:18px"><h3>Master list by Type</h3></div>
-  <div class="master" id="master-list"></div>
-  <div class="error" id="error"></div>
-  <script src="card-checker.js"></script>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>NLSIC SI card checker</title>
+    <link rel="stylesheet" href="card-checker.css" />
+  </head>
+  <body>
+    <h2>NLSIC SI card checker</h2>
+    <div class="drop" id="drop">Drop your results CSV file here</div>
+    <div class="meta" id="meta"></div>
+    <div class="summary" id="summary"></div>
+    <div><h3>Master list by Type</h3></div>
+    <div class="master" id="master-list"></div>
+    <div class="error" id="error"></div>
+    <script src="card-checker.js"></script>
+  </body>
 </html>
